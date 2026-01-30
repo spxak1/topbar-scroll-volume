@@ -1,0 +1,11 @@
+# Ignore compiled schemas
+schemas/gschemas.compiled
+
+# Ignore packaging files
+*.zip
+*.tar.gz
+
+# Ignore system/editor junk
+.DS_Store
+*~
+*.swp

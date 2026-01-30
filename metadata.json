@@ -1,0 +1,9 @@
+{
+  "name": "TopBar Scroll Volume",
+  "description": "Change system volume by scrolling on the Top Bar",
+  "uuid": "topbar-scroll-volume@spxak1",
+  "shell-version": [ "47", "48", "49", "50" ],
+  "url": "https://github.com/spxak1/topbar-scroll-volume",
+  "settings-schema": "org.gnome.shell.extensions.topbar-scroll-volume",
+  "version": 1
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.topbar-scroll-volume" path="/org/gnome/shell/extensions/topbar-scroll-volume/">
+    <key name="invert-scroll" type="b">
+      <default>false</default>
+      <summary>Invert Scroll Direction</summary>
+      <description>If true, scrolling down increases volume.</description>
+    </key>
+  </schema>
+</schemalist>
